@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="620" viewBox="0 0 1800 620" role="img" aria-labelledby="title desc">
+  <title id="title">FSS — Freelance Support Services</title>
+  <desc id="desc">FSS monogram with olive and champagne orbit accents and the tagline Your Virtual Support Partner.</desc>
+  <defs>
+    <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2A3723"/>
+      <stop offset="0.58" stop-color="#2A3723"/>
+      <stop offset="1" stop-color="#DCBC98"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#DCBC98"/>
+      <stop offset="1" stop-color="#B9BBA8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1800" height="620" fill="#E8E5DD"/>
+  <!-- Orbit accents -->
+  <path d="M110 190 C230 28 555 10 690 122" fill="none" stroke="url(#orbit)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M95 438 C205 560 520 568 700 432" fill="none" stroke="url(#gold)" stroke-width="22" stroke-linecap="round"/>
+  <path d="M590 78 L608 119 L650 137 L608 155 L590 197 L572 155 L530 137 L572 119 Z" fill="#DCBC98"/>
+  <!-- FSS monogram -->
+  <g fill="#0C0A08">
+    <path d="M120 210 H390 L344 267 H224 L196 300 H305 L263 351 H153 L105 408 H28 Z"/>
+    <path d="M418 210 H666 L625 267 H485 C468 267 455 278 455 291 C455 303 465 310 483 310 H565 C625 310 647 340 647 373 C647 421 605 454 543 454 H280 L325 397 H518 C537 397 550 386 550 372 C550 359 539 352 522 352 H442 C384 352 354 323 354 287 C354 242 379 210 418 210 Z"/>
+    <path d="M704 210 H951 L910 267 H770 C753 267 740 278 740 291 C740 303 750 310 768 310 H850 C910 310 932 340 932 373 C932 421 890 454 828 454 H565 L610 397 H803 C822 397 835 386 835 372 C835 359 824 352 807 352 H727 C669 352 639 323 639 287 C639 242 665 210 704 210 Z"/>
+  </g>
+  <!-- Cursor cut-in / pointer detail -->
+  <path d="M190 285 L251 344 L226 348 L241 382 L221 391 L206 357 L187 375 Z" fill="#E8E5DD"/>
+  <path d="M190 285 L251 344 L226 348 L241 382 L221 391 L206 357 L187 375 Z" fill="none" stroke="#0C0A08" stroke-width="7" stroke-linejoin="round"/>
+  <!-- Divider -->
+  <path d="M1015 145 V475" stroke="#2A3723" stroke-width="3"/>
+  <!-- Wordmark -->
+  <g font-family="Montserrat, Avenir Next, Arial, sans-serif" font-weight="800" letter-spacing="2">
+    <text x="1080" y="255" font-size="82" fill="#0C0A08">FREELANCE</text>
+    <text x="1080" y="350" font-size="82" fill="#2A3723">SUPPORT SERVICES</text>
+  </g>
+  <path d="M1085 412 H1170 M1640 412 H1725" stroke="#DCBC98" stroke-width="5" stroke-linecap="round"/>
+  <text x="1405" y="426" text-anchor="middle" font-family="Montserrat, Avenir Next, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="8" fill="#2A3723">YOUR VIRTUAL SUPPORT PARTNER</text>
+</svg>
