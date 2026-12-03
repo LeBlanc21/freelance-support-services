@@ -1,24 +1,24 @@
-# Pixel-Perfect Screenshot
+# Freelance Support Services
 
-Implement exactly the screenshot and nothing else
-
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/deed750b-0d66-434b-bf50-36e8a29753fe).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+The website for FSS Team, offering creative, digital, administrative, and customer support services.
 
 ## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+Requires Node.js and npm.
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+npm install
 npm run dev
 ```
+
+## Checks
+
+```sh
+npm run lint
+npm test
+npm run build
+```
+
+## Contact delivery
+
+Contact delivery is disabled until `VITE_CONTACT_EMAIL` is configured with the FSS Team receiving inbox. Inquiries are submitted through FormSubmit; verify inbox delivery after activating the address.
