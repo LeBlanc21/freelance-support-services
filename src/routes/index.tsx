@@ -1,23 +1,12 @@
-import { createFileRoute } from "@tanstack/react-router";
-
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
-export const Route = createFileRoute("/")({
-  component: Index,
+import { createFileRoute, Link } from '@tanstack/react-router';
+import { ArrowUpRight, BriefcaseBusiness, Palette, Headphones, FolderOpen, ShieldCheck, MessagesSquare, Lightbulb, ListChecks } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { ContactBand, Eyebrow, PortraitPlaceholder, Reveal, ServiceCards, TextLink } from '@/components/portfolio';
+import { pageHead, profile } from '@/lib/portfolio';
+import workspace from '@/assets/workspace.webp.asset.json';
+export const Route = createFileRoute('/')({
+  head: () => ({ ...pageHead('Creative & Digital Freelance Support', 'Meet Nisey Santos, your freelance partner for virtual assistance, creative services, social media, customer support and administrative work.'), scripts: [{ type: 'application/ld+json', children: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Person', name: profile.name, jobTitle: 'Freelance Professional', knowsAbout: ['Virtual Assistance', 'Social Media Management', 'Graphic Design', 'Video Editing', 'Content Moderation', 'Customer Support', 'Cold Calling', 'Data Entry', 'Administrative Support'] }) }] }),
+  component: Home,
 });
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}
+const strengths = [ { icon: ShieldCheck, title: 'Reliability you can count on', text: 'Clear commitments, careful follow-through, and respect for your time.' }, { icon: MessagesSquare, title: 'Communication that’s clear', text: 'Thoughtful updates and open conversations, so we stay on the same page.' }, { icon: Lightbulb, title: 'A creative, adaptable mindset', text: 'Fresh thinking and a flexible approach to your business and its needs.' }, { icon: ListChecks, title: 'Care in the little details', text: 'Organized work and careful checks, from the first brief to the final delivery.' } ];
+function Home() { return <><section className="hero"><img className="hero-photo" src={workspace.url} alt="Bright creative workspace with a laptop, plant and neatly organized desk" fetchPriority="high" width={1800} height={1200}/><div className="hero-content site-width"><div className="hero-copy"><Eyebrow>INDEPENDENT FREELANCER · CREATIVE & DIGITAL SUPPORT</Eyebrow><h1>Thoughtful work.<br/><em>Reliable support.</em></h1><p className="hero-description">Hi, I’m Nisey Santos. I help businesses move forward with creative, digital, and administrative support—so you can focus on what you do best.</p><div className="hero-actions"><Button asChild variant="secondary" size="lg"><Link to="/contact">Hire Me <ArrowUpRight/></Link></Button><Button asChild variant="outline" size="lg"><Link to="/services">View My Services <ArrowUpRight/></Link></Button></div><div className="hero-identity"><div className="mini-monogram" aria-label="Profile image placeholder">NS</div><div><strong>Nisey Santos</strong><small>Your next freelance partner</small></div></div></div></div><span className="hero-caption">A little creativity. A lot of capability.</span></section><div className="expertise-strip"><div className="site-width expertise-inner"><span>VERSATILE SUPPORT. ONE DEDICATED PARTNER.</span><div className="expertise-items"><span><BriefcaseBusiness size={18} strokeWidth={1.4}/>Virtual Assistance</span><span><Palette size={18} strokeWidth={1.4}/>Creative Services</span><span><Headphones size={18} strokeWidth={1.4}/>Customer Support</span><span><FolderOpen size={18} strokeWidth={1.4}/>Administrative Support</span></div></div></div><section className="section site-width"><Reveal><div className="section-heading"><div><Eyebrow>HOW I CAN HELP</Eyebrow><h2>More support.<br/><em>More room to grow.</em></h2></div><p>From the everyday essentials to the creative details, get the support your business needs to keep moving.</p></div></Reveal><ServiceCards featured/><div className="section-end"><TextLink>Explore All 9 Services</TextLink></div></section><section className="about-band"><div className="site-width about-layout"><Reveal><PortraitPlaceholder/></Reveal><Reveal className="about-copy"><Eyebrow>A PERSON BEHIND THE PROCESS</Eyebrow><h2>Hi, I’m Nisey.<br/><em>Your work, in thoughtful hands.</em></h2><p>I bring a versatile approach to freelance work, combining creative thinking with organized, practical support.</p><p>Whether it’s a content calendar, a customer conversation, or the details that keep your day running smoothly, I approach each task with care and clear communication.</p><TextLink to="/about">A Little More About Me</TextLink></Reveal></div></section><section className="section site-width"><Reveal><div className="section-heading"><div><Eyebrow>THE WAY I WORK</Eyebrow><h2>Good work. <em>Better together.</em></h2></div><TextLink to="/how-i-work">See My Process</TextLink></div><div className="strength-grid">{strengths.map(s => <div className="strength" key={s.title}><s.icon size={25} strokeWidth={1.3}/><h3>{s.title}</h3><p>{s.text}</p></div>)}</div></Reveal></section><ContactBand/></>; }

@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Portfolio architecture
+- Keep public page content in separate TanStack leaf routes and the shared navigation/footer in SiteShell rendered by the root; this preserves consistent navigation and individual metadata.
+- Keep service data, inquiry validation and shared metadata in src/lib/portfolio.ts; this keeps all page views consistent with the same service catalog.
+- Submit contact inquiries directly to the free FormSubmit endpoint only when a receiving email is configured; never simulate delivery or store inquiries locally.
+- Define visual styles and palette in src/styles.css and use semantic Button variants; this keeps the complete portfolio theme consistent.
