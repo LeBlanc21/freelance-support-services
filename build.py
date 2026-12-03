@@ -1,6 +1,6 @@
 import os, json, html
 NAME = 'FSS Team'
-DOM = 'https://example.com'
+DOM = 'https://freelance-support-services.vercel.app'
 EMAIL = '[your@email.com]'
 FORM = 'https://formspree.io/f/mrpqnyly'
 I = 'M4 6h16M4 12h16M4 18h10'
